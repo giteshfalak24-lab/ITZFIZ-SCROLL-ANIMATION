@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  overflow-x: hidden;
+  background: #d6d6d6;
+  color: white;
+}
+
+/* SECTION */
+.section {
+  height: 200vh;
+  position: relative;
+}
+
+/* STICKY TRACK */
+.track {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 0px;
+  display: flex;
+  align-items: center;
+}
+
+/* ROAD */
+.road {
+  height: 300px;
+  background: #222;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  width: 100%;
+  background: linear-gradient(to right, #45db7d, transparent);
+}
+
+/* CAR */
+.car {
+  height: 300px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+/* GREEN TRAIL */
+.trail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 200px;
+  width: 0;
+  z-index: 1;
+}
+
+/* VALUE TEXT */
+.value-add {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  font-size: 6rem;
+  font-weight: bold;
+  display: flex;
+  gap: 0.2rem;
+  z-index: 5;
+}
+
+.value-letter {
+  opacity: 0;
+  color: #111;
+}
+
+/* STATS CONTAINERS */
+.stats-top,
+.stats-bottom {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.stats-top {
+  top: 8%;
+}
+
+.stats-bottom {
+  bottom: 8%;
+}
+
+.text-box {
+  opacity: 0;
+  padding: 35px;
+  border-radius: 10px;
+  width: 320px;
+  text-align: left;
+  font-size: 18px;
+}
+
+.num-box {
+  font-weight: bold;
+}
+
+#box1 {
+  background: #def54f;
+  color: #111;
+}
+
+#box2 {
+  background: #6ac9ff;
+  color: #111;
+}
+
+#box3 {
+  background: #333;
+  color: #fff;
+}
+
+#box4 {
+  background: #fa7328;
+  color: #111;
+}
+
+@media(max-width:768px) {
+  .value-add {
+    font-size: 2rem;
+  }
+
+  .text-box {
+    width: 150px;
+  }
+}

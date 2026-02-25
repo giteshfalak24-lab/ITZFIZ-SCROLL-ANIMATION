@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scroll Car Animation</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+<div class="section">
+  <div class="track">
+    <div class="road">
+
+      <img src="car.png" class="car" id="car">
+      <div class="trail" id="trail"></div>
+
+      <div class="value-add" id="valueText">
+        <span class="value-letter">W</span>
+        <span class="value-letter">E</span>
+        <span class="value-letter">L</span>
+        <span class="value-letter">C</span>
+        <span class="value-letter">O</span>
+        <span class="value-letter">M</span>
+        <span class="value-letter">E</span>
+        <span class="value-letter">&nbsp;</span>
+        <span class="value-letter">I</span>
+        <span class="value-letter">T</span>
+        <span class="value-letter">Z</span>
+        <span class="value-letter">F</span>
+        <span class="value-letter">I</span>
+        <span class="value-letter">Z</span>
+      </div>
+
+    </div>
+
+    <!-- TOP STATS -->
+    <div class="stats-top">
+      <div class="text-box" id="box1">
+        <div class="num-box" data-value="1500">0</div>
+        Happy Customers
+      </div>
+      <div class="text-box" id="box3">
+        <div class="num-box" data-value="100">0</div>
+        Projects Completed
+      </div>
+    </div>
+
+    <!-- BOTTOM STATS -->
+    <div class="stats-bottom">
+      <div class="text-box" id="box2">
+        <div class="num-box" data-value="80%">0</div>
+        Decreased phone calls
+      </div>
+      <div class="text-box" id="box4">
+        <div class="num-box" data-value="75">0</div>
+        Awards Won
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<script src="script2.js"></script>
+
+</body>
+</html>
